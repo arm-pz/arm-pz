@@ -19,7 +19,7 @@ I build cloud-native services on .NET and AWS, and custom MCP servers that conne
 On the side I write plain-markdown skills that teach AI coding agents (Claude Code, Cursor, Codex) one craft each. They are free, need no API keys and have nothing to run. Every skill states what it will not do, and none applies changes without your approval.
 
 <!-- skills:start -->
-_71 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_72 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -89,6 +89,7 @@ _71 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [insights-to-prompts](https://skills.caffeinity.com/insights-to-prompts/) | Turn a Claude Code /insights report into before/after rewrites of the prompts that caused friction — both the prompts you type in sessions and the prompt text inside your own skills. [source](https://github.com/arm-pz/insights-to-prompts) |
 | [ship-second-brain](https://skills.caffeinity.com/ship-second-brain/) | Builds and maintains a team second brain in one markdown folder: raw issues, PRs, specs and call notes saved first, cut into one-idea notes with a source and confidence (seen, verified, opinion), linked, verified against the source, summed… [source](https://github.com/arm-pz/ship-second-brain) |
 | [address-findings](https://skills.caffeinity.com/address-findings/) | Fixes the CRITICAL and HIGH findings in a consistent-code-review report for one pull request, staying inside the files that PR already changes, then reports each finding as fixed, won't fix (with evidence) or escalate. [source](https://github.com/arm-pz/address-findings) |
+| [agent-attack-preflight](https://skills.caffeinity.com/agent-attack-preflight/) | Authorized pre-launch audit of your own code and public footprint against how autonomous AI attack agents hunt cloud and model-API credentials. [source](https://github.com/arm-pz/agent-attack-preflight) |
 
 ### SEO & Search
 
