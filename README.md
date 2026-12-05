@@ -19,7 +19,7 @@ I build cloud-native services on .NET and AWS, and custom MCP servers that conne
 On the side I write plain-markdown skills that teach AI coding agents (Claude Code, Cursor, Codex) one craft each. They are free, need no API keys and have nothing to run. Every skill states what it will not do, and none applies changes without your approval.
 
 <!-- skills:start -->
-_72 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_83 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -46,6 +46,11 @@ _72 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [replace-dead-tools](https://skills.caffeinity.com/replace-dead-tools/) | Checks every tool named on best-of and alternatives lists for shutdowns, parked domains, acquisitions and abandonment, confirms each verdict with evidence a person can open, and drafts a "replace the dead entry with us" pitch per affected… [source](https://github.com/arm-pz/replace-dead-tools) |
 | [plugin-directory-gate](https://skills.caffeinity.com/plugin-directory-gate/) | Checks a Claude Code plugin folder against the Claude plugin directory's submission rules and returns GO or HOLD, with each blocking issue, policy hold and warning as rule, file:line and fix (scripts, install lines even in docs… [source](https://github.com/arm-pz/plugin-directory-gate) |
 | [skill-eval-suite](https://skills.caffeinity.com/skill-eval-suite/) | Builds and runs the eval suite for a recurring agent loop or skill - about 5% golden, 80% real prompts graded on trajectory, 15% author-judged, with must-do, must-not and keep-working cases. [source](https://github.com/arm-pz/skill-eval-suite) |
+| [ai-starter-course](https://skills.caffeinity.com/ai-starter-course/) | Runs a fun, self-paced weekly course on AI for one non-technical learner: how AI and LLMs work in plain words (tokens, parameters, weights, GPUs), today's tools for images, video, voiceovers and slides, using Claude or ChatGPT in daily… [source](https://github.com/arm-pz/ai-starter-course) |
+| [public-domain-match-cut](https://skills.caffeinity.com/public-domain-match-cut/) | Make a short match-cut video (a 3-10 second loop of fast cuts where one shape, like a circle, stays in the same spot while the picture changes) using only public-domain or CC0 images pulled from museum and archive libraries, then render it… [source](https://github.com/arm-pz/public-domain-match-cut) |
+| [reel-cutaway-storyboard](https://skills.caffeinity.com/reel-cutaway-storyboard/) | Turn an uploaded reel, video file, or playable link into a visual editing storyboard with timed B-roll cutaways. [source](https://github.com/arm-pz/reel-cutaway-storyboard) |
+| [refine-talking-reels](https://skills.caffeinity.com/refine-talking-reels/) | Refine an existing talking-head video into a short vertical reel with translated or animated captions, story-led cutaways, and optional reaction inserts. [source](https://github.com/arm-pz/refine-talking-reels) |
+| [travel-poster-storyboard](https://skills.caffeinity.com/travel-poster-storyboard/) | Paint one wordless six-panel storyboard sheet in a mid-century Indian travel-poster style. [source](https://github.com/arm-pz/travel-poster-storyboard) |
 
 ### Publish & Discover
 
@@ -90,6 +95,8 @@ _72 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [ship-second-brain](https://skills.caffeinity.com/ship-second-brain/) | Builds and maintains a team second brain in one markdown folder: raw issues, PRs, specs and call notes saved first, cut into one-idea notes with a source and confidence (seen, verified, opinion), linked, verified against the source, summed… [source](https://github.com/arm-pz/ship-second-brain) |
 | [address-findings](https://skills.caffeinity.com/address-findings/) | Fixes the CRITICAL and HIGH findings in a consistent-code-review report for one pull request, staying inside the files that PR already changes, then reports each finding as fixed, won't fix (with evidence) or escalate. [source](https://github.com/arm-pz/address-findings) |
 | [agent-attack-preflight](https://skills.caffeinity.com/agent-attack-preflight/) | Authorized pre-launch audit of your own code and public footprint against how autonomous AI attack agents hunt cloud and model-API credentials. [source](https://github.com/arm-pz/agent-attack-preflight) |
+| [anthropic-claude-code-playbook](https://skills.caffeinity.com/anthropic-claude-code-playbook/) | Apply Anthropic's 5 internal Claude Code workflows and team operating patterns to any codebase or task. [source](https://github.com/arm-pz/anthropic-claude-code-playbook) |
+| [aeo-loss-diagnosis](https://skills.caffeinity.com/aeo-loss-diagnosis/) | Turn the buying questions where AI assistants (ChatGPT, Claude, Gemini, Perplexity) recommend your competitors instead of you into a ranked, evidence-backed fix list. [source](https://github.com/arm-pz/aeo-loss-diagnosis) |
 
 ### SEO & Search
 
@@ -112,6 +119,7 @@ _72 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [platform-content](https://skills.caffeinity.com/platform-content/) | Writes platform-native content packs from one brief: X threads, LinkedIn posts, YouTube and TikTok scripts, Instagram captions, newsletters and blog articles, each shaped to how that platform is actually read. [source](https://github.com/arm-pz/platform-content) |
 | [sales-copy](https://skills.caffeinity.com/sales-copy/) | Writes buyer-facing conversion assets: long-form sales pages, landing pages, launch and abandoned-cart email sequences and ad variations, built on the offer and the objections you can actually back. [source](https://github.com/arm-pz/sales-copy) |
 | [ai-team-blueprint](https://skills.caffeinity.com/ai-team-blueprint/) | Guide a solo operator or small business from "I want an AI team" to a ready-to-run v1 blueprint for a team of 3 to 5 Claude agents. [source](https://github.com/arm-pz/ai-team-blueprint) |
+| [x-growth-post](https://skills.caffeinity.com/x-growth-post/) | Use when someone asks to draft an X (Twitter) post or tweet to get GitHub stars or forks for an open-source tool: one package with a link-free main post plus a first reply that carries the repo URL, even if they never say "growth", and… [source](https://github.com/arm-pz/x-growth-post) |
 
 ### Outbound
 
@@ -119,6 +127,8 @@ _72 skills and 7 mods in 9 groups. This block is generated from the [skills site
 |---|---|
 | [cold-email-list-gate](https://skills.caffeinity.com/cold-email-list-gate/) | Gate a cold-email lead list before it loads: sample ten rows, check company, title, size, and mailbox against the ICP, compare data providers on the same criteria, and return a GO or HOLD decision with the fail pattern and the re-run… [source](https://github.com/arm-pz/cold-email-list-gate) |
 | [cold-email-ops](https://skills.caffeinity.com/cold-email-ops/) | Plan and audit a cold-email program at volume and keep it from degrading: computes inbox and domain capacity from a monthly send target, sets per-domain reply-rate floors, burn-replacement cadence, shadow-ban tests, and automation error… [source](https://github.com/arm-pz/cold-email-ops) |
+| [email-preflight](https://skills.caffeinity.com/email-preflight/) | Checks one email before an agent sends it under the user's name and returns a send-ready payload (HTML body with a plain alternative, subject, attachments, confirmed sending account) plus a short preflight report, then holds the send until… [source](https://github.com/arm-pz/email-preflight) |
+| [inbox-sweep](https://skills.caffeinity.com/inbox-sweep/) | Takes an overloaded Gmail or Outlook inbox down to zero and keeps it there, in seven passes - triage rules, bulk purge search strings, a reply-today/this-week/never shortlist with drafts, reply templates, refill-stopping filters… [source](https://github.com/arm-pz/inbox-sweep) |
 
 ### Career
 
@@ -130,6 +140,7 @@ _72 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [career-track](https://skills.caffeinity.com/career-track/) | For the moves around a career: a positioning line you can repeat, the case for the next level, review and promotion narratives, salary negotiation scripts and a ninety-day plan. [source](https://github.com/arm-pz/career-track) |
 | [prompts-to-workflow](https://skills.caffeinity.com/prompts-to-workflow/) | Turns a pasted batch of prompts that together do one multi-step job into a workflow, then decides how to split it into skills. [source](https://github.com/arm-pz/prompts-to-workflow) |
 | [opus-playbook](https://skills.caffeinity.com/opus-playbook/) | Playbook for a lead model (Fable) that deputes a task to Opus, or to any subagent or worker session. [source](https://github.com/arm-pz/opus-playbook) |
+| [skills-to-dynamic-workflow](https://skills.caffeinity.com/skills-to-dynamic-workflow/) | Turns a workflow, an ordered set of agent skills, or an existing orchestrator (a chain skill, a workflow agent, a folder of subagent prompts) into a Claude Code dynamic workflow script that runs those skills as subagents. [source](https://github.com/arm-pz/skills-to-dynamic-workflow) |
 
 ### Thinking & Learning
 
