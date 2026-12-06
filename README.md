@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_83 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_85 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -73,6 +73,7 @@ _83 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [reel-cutaway-storyboard](https://skills.caffeinity.com/reel-cutaway-storyboard/) | Turn an uploaded reel, video file, or playable link into a visual editing storyboard with timed B-roll cutaways. [source](https://github.com/arm-pz/reel-cutaway-storyboard) |
 | [refine-talking-reels](https://skills.caffeinity.com/refine-talking-reels/) | Refine an existing talking-head video into a short vertical reel with translated or animated captions, story-led cutaways, and optional reaction inserts. [source](https://github.com/arm-pz/refine-talking-reels) |
 | [travel-poster-storyboard](https://skills.caffeinity.com/travel-poster-storyboard/) | Paint one wordless six-panel storyboard sheet in a mid-century Indian travel-poster style. [source](https://github.com/arm-pz/travel-poster-storyboard) |
+| [ai-consulting-proposal](https://skills.caffeinity.com/ai-consulting-proposal/) | Use when an AI or automation consultant wants to turn discovery notes or client interviews into an ROI-led proposal and close: pains sorted into make money, improve quality or save time with a dollar value backed by a client quote, a… [source](https://github.com/arm-pz/ai-consulting-proposal) |
 
 ### Publish & Discover
 
@@ -163,6 +164,7 @@ _83 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [prompts-to-workflow](https://skills.caffeinity.com/prompts-to-workflow/) | Turns a pasted batch of prompts that together do one multi-step job into a workflow, then decides how to split it into skills. [source](https://github.com/arm-pz/prompts-to-workflow) |
 | [opus-playbook](https://skills.caffeinity.com/opus-playbook/) | Playbook for a lead model (Fable) that deputes a task to Opus, or to any subagent or worker session. [source](https://github.com/arm-pz/opus-playbook) |
 | [skills-to-dynamic-workflow](https://skills.caffeinity.com/skills-to-dynamic-workflow/) | Turns a workflow, an ordered set of agent skills, or an existing orchestrator (a chain skill, a workflow agent, a folder of subagent prompts) into a Claude Code dynamic workflow script that runs those skills as subagents. [source](https://github.com/arm-pz/skills-to-dynamic-workflow) |
+| [remote-job-boards](https://skills.caffeinity.com/remote-job-boards/) | Use when someone hunting for remote work asks where to look: which remote job boards fit their role, region and pay model (full-time, contract, freelance, crypto or web3), a short ranked list instead of 40 open tabs, a weekly scan routine… [source](https://github.com/arm-pz/remote-job-boards) |
 
 ### Thinking & Learning
 
