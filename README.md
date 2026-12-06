@@ -1,22 +1,44 @@
 # Abdul Rahman P Z
 
-**Senior backend developer: .NET, AWS and custom MCP servers.**
-About 10 years of experience. Based in Coimbatore. [Available immediately / open to roles in ...]
+**I build merge gates and evals for agent-written code.**
 
-[Email](mailto:info@caffeinity.com) · [LinkedIn:](https://www.linkedin.com/in/itsarm/) · [Skills site](https://skills.caffeinity.com)
+Claude Code and Codex can open a pull request in minutes. My work decides whether that PR is allowed to land. I build review loops where the merge decision is made by code, not by the model, and evals that measure whether an agent skill actually got better.
+
+Underneath that are ten years of enterprise C#/.NET and AWS delivery at Cognizant, Infosys and Accenture (Comcast programme, Client Champion Award, top 5%). Since late 2024 I have built C# MCP servers with explicit read/write contracts, so agents only touch approved business data.
+
+Coimbatore, India · remote · open to agent infrastructure, evaluation and applied-AI roles.
+
+[Portfolio](https://arm-pz.github.io/arm-pz/) · [LinkedIn](https://www.linkedin.com/in/itsarm/) · [Email](mailto:info@caffeinity.com) · [SkillSmith](https://skillsmith.tech)
 
 ---
 
-## Backend and cloud work
+## Featured work
 
-I build cloud-native services on .NET and AWS, and custom MCP servers that connect AI agents to real systems.
+| Repo | What it proves |
+|---|---|
+| [**pr-graph**](https://github.com/arm-pz/pr-graph) | A merge gate for agent-written PRs. Agents review, fix blocking findings on the PR's own branch, and a fresh reviewer checks each fix. A Python gate, not the model, decides the merge: it refuses 34 known-bad PR states in CI and only merges the exact SHA that was reviewed. |
+| [**skill-eval-suite**](https://github.com/arm-pz/skill-eval-suite) | Evals for agent skills and scheduled loops: real prompts graded on trajectory, pass rates over 3+ trials, a hidden holdout, token budgets as gates, and a known-bad set every judge must fail first. |
+| [**consistent-code-review**](https://github.com/arm-pz/consistent-code-review) | A code review that gives the same answer twice on unchanged code: fixed checklist order, file, line and snippet for every finding, re-runs reconciled by a SHA-256 input ID. |
+| [**address-findings**](https://github.com/arm-pz/address-findings) | The fixer half of the loop. It touches only CRITICAL and HIGH findings, stays inside the PR's own files, makes one commit per finding and never merges. |
+| [**workflow-graph**](https://github.com/arm-pz/workflow-graph) | A JSON Schema and shared Python runtime for typed, loop-backed, code-gated agent workflows. |
+| [**caffeinity-skills**](https://github.com/arm-pz/caffeinity-skills) | The plugin marketplace behind [SkillSmith](https://skillsmith.tech): 80+ tested agent skills, 12 chained workflows and 7 Claude Code mods. |
 
+---
+
+## Stack
+
+- **Agent work:** Claude Code, Codex, Cursor, MCP, agent evaluation, review loops, Ollama
+- **Engineering:** C#, .NET 8/9, ASP.NET Core, Python, REST APIs, microservices, event-driven design, CI/CD
+- **Cloud:** AWS (Lambda, SQS, SNS, Glue, S3, DynamoDB), Terraform, SQL Server
 
 ---
 
 ## Open-source agent skills
 
-On the side I write plain-markdown skills that teach AI coding agents (Claude Code, Cursor, Codex) one craft each. They are free, need no API keys and have nothing to run. Every skill states what it will not do, and none applies changes without your approval.
+Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. They are free, need no API keys and have nothing to run. Every skill says what it will not do, and none applies changes without your approval.
+
+<details>
+<summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
 _83 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
@@ -175,33 +197,18 @@ Skills hand work to each other in brews (workflows). Start with [caffeinity-rout
 
 <!-- skills:end -->
 
-Each skill has a page on the [skills site](https://skills.caffeinity.com) with its exact install command.
+</details>
 
----
-
-## Install
+Install any skill with:
 
 ```bash
 npx skills add arm-pz/<skill-name>
 ```
 
-The installer detects your agent and puts the skill in the right folder. Add `--dry-run` to preview. Some repos also need `--skill <skill-name>`; each skill's page shows the exact command.
+The installer detects your agent and puts the skill in the right folder. Add `--dry-run` to preview. Each skill's page on [SkillSmith](https://skillsmith.tech) shows its exact install command.
 
 ---
 
-## How I work
-
-- **Honest claims.** Skills optimize what is true and never fabricate numbers, stars or results.
-- **Stated limits.** Each README says what the tool does not do.
-- **Approval first.** Skills ask before applying changes.
-
----
-
-## Contact
-
-Hiring or collaborating: [[LinkedIn](https://www.linkedin.com/in/itsarm/)].
-Skill problems or ideas: open an issue on the skill's repo.
+Hiring or collaborating: [LinkedIn](https://www.linkedin.com/in/itsarm/) or [email](mailto:info@caffeinity.com). Problems or ideas for a skill: open an issue on that skill's repo.
 
 <sub>If a skill saved you time, you can [buy me a coffee](https://buymeacoffee.com/vagabond_) or star the repo.</sub>
-
-
