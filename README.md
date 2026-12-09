@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_85 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_86 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -74,6 +74,7 @@ _85 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [refine-talking-reels](https://skills.caffeinity.com/refine-talking-reels/) | Refine an existing talking-head video into a short vertical reel with translated or animated captions, story-led cutaways, and optional reaction inserts. [source](https://github.com/arm-pz/refine-talking-reels) |
 | [travel-poster-storyboard](https://skills.caffeinity.com/travel-poster-storyboard/) | Paint one wordless six-panel storyboard sheet in a mid-century Indian travel-poster style. [source](https://github.com/arm-pz/travel-poster-storyboard) |
 | [ai-consulting-proposal](https://skills.caffeinity.com/ai-consulting-proposal/) | Use when an AI or automation consultant wants to turn discovery notes or client interviews into an ROI-led proposal and close: pains sorted into make money, improve quality or save time with a dollar value backed by a client quote, a… [source](https://github.com/arm-pz/ai-consulting-proposal) |
+| [economize-swarm](https://skills.caffeinity.com/economize-swarm/) | Cuts token and quota burn in EGM (multi-lens Goldfish) reviews and multi-agent Swarm runs before and during execution. [source](https://github.com/arm-pz/economize-swarm) |
 
 ### Publish & Discover
 
