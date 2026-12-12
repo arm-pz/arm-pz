@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_86 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_88 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -75,6 +75,7 @@ _86 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [travel-poster-storyboard](https://skills.caffeinity.com/travel-poster-storyboard/) | Paint one wordless six-panel storyboard sheet in a mid-century Indian travel-poster style. [source](https://github.com/arm-pz/travel-poster-storyboard) |
 | [ai-consulting-proposal](https://skills.caffeinity.com/ai-consulting-proposal/) | Use when an AI or automation consultant wants to turn discovery notes or client interviews into an ROI-led proposal and close: pains sorted into make money, improve quality or save time with a dollar value backed by a client quote, a… [source](https://github.com/arm-pz/ai-consulting-proposal) |
 | [economize-swarm](https://skills.caffeinity.com/economize-swarm/) | Cuts token and quota burn in EGM (multi-lens Goldfish) reviews and multi-agent Swarm runs before and during execution. [source](https://github.com/arm-pz/economize-swarm) |
+| [agent-use-case-triage](https://skills.caffeinity.com/agent-use-case-triage/) | Use when someone has a proposed or backlogged AI agent use case (or a list of them) and needs to decide whether it should be an agent at all and whether it is ready to build: "should this be an agent?", "which of these agent ideas do we… [source](https://github.com/arm-pz/agent-use-case-triage) |
 
 ### Publish & Discover
 
@@ -144,6 +145,7 @@ _86 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [sales-copy](https://skills.caffeinity.com/sales-copy/) | Writes buyer-facing conversion assets: long-form sales pages, landing pages, launch and abandoned-cart email sequences and ad variations, built on the offer and the objections you can actually back. [source](https://github.com/arm-pz/sales-copy) |
 | [ai-team-blueprint](https://skills.caffeinity.com/ai-team-blueprint/) | Guide a solo operator or small business from "I want an AI team" to a ready-to-run v1 blueprint for a team of 3 to 5 Claude agents. [source](https://github.com/arm-pz/ai-team-blueprint) |
 | [x-growth-post](https://skills.caffeinity.com/x-growth-post/) | Use when someone asks to draft an X (Twitter) post or tweet to get GitHub stars or forks for an open-source tool: one package with a link-free main post plus a first reply that carries the repo URL, even if they never say "growth", and… [source](https://github.com/arm-pz/x-growth-post) |
+| [agent-rule-eval](https://skills.caffeinity.com/agent-rule-eval/) | Use when someone wants to know whether one rule in AGENTS.md, CLAUDE.md, a skill or a prompt actually changes what their coding agent does, or whether it still works after a model, harness or instruction change: "test my TDD rule", "does… [source](https://github.com/arm-pz/agent-rule-eval) |
 
 ### Outbound
 
