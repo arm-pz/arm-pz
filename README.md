@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_88 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_89 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -168,6 +168,7 @@ _88 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [opus-playbook](https://skills.caffeinity.com/opus-playbook/) | Playbook for a lead model (Fable) that deputes a task to Opus, or to any subagent or worker session. [source](https://github.com/arm-pz/opus-playbook) |
 | [skills-to-dynamic-workflow](https://skills.caffeinity.com/skills-to-dynamic-workflow/) | Turns a workflow, an ordered set of agent skills, or an existing orchestrator (a chain skill, a workflow agent, a folder of subagent prompts) into a Claude Code dynamic workflow script that runs those skills as subagents. [source](https://github.com/arm-pz/skills-to-dynamic-workflow) |
 | [remote-job-boards](https://skills.caffeinity.com/remote-job-boards/) | Use when someone hunting for remote work asks where to look: which remote job boards fit their role, region and pay model (full-time, contract, freelance, crypto or web3), a short ranked list instead of 40 open tabs, a weekly scan routine… [source](https://github.com/arm-pz/remote-job-boards) |
+| [agent-step-graph](https://skills.caffeinity.com/agent-step-graph/) | Use when a repeatable agent job burns tokens because the model is asked what to do after every step (write the file, compile, run tests, lint, build, migrate, release) even though the next step is already known: "my agent keeps calling the… [source](https://github.com/arm-pz/agent-step-graph) |
 
 ### Thinking & Learning
 
