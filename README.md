@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_89 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_90 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -122,6 +122,7 @@ _89 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [agent-attack-preflight](https://skills.caffeinity.com/agent-attack-preflight/) | Authorized pre-launch audit of your own code and public footprint against how autonomous AI attack agents hunt cloud and model-API credentials. [source](https://github.com/arm-pz/agent-attack-preflight) |
 | [anthropic-claude-code-playbook](https://skills.caffeinity.com/anthropic-claude-code-playbook/) | Apply Anthropic's 5 internal Claude Code workflows and team operating patterns to any codebase or task. [source](https://github.com/arm-pz/anthropic-claude-code-playbook) |
 | [aeo-loss-diagnosis](https://skills.caffeinity.com/aeo-loss-diagnosis/) | Turn the buying questions where AI assistants (ChatGPT, Claude, Gemini, Perplexity) recommend your competitors instead of you into a ranked, evidence-backed fix list. [source](https://github.com/arm-pz/aeo-loss-diagnosis) |
+| [trim-agent-harness](https://skills.caffeinity.com/trim-agent-harness/) | Audit an AI agent harness (system prompt, tool list, command timeouts, context compaction) and produce a trim plan that hands decisions back to a capable model, following the Freehand paper (arXiv 2612.02442) - one shell with model-set… [source](https://github.com/arm-pz/trim-agent-harness) |
 
 ### SEO & Search
 
