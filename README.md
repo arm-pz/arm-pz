@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_90 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_91 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -147,6 +147,7 @@ _90 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [ai-team-blueprint](https://skills.caffeinity.com/ai-team-blueprint/) | Guide a solo operator or small business from "I want an AI team" to a ready-to-run v1 blueprint for a team of 3 to 5 Claude agents. [source](https://github.com/arm-pz/ai-team-blueprint) |
 | [x-growth-post](https://skills.caffeinity.com/x-growth-post/) | Use when someone asks to draft an X (Twitter) post or tweet to get GitHub stars or forks for an open-source tool: one package with a link-free main post plus a first reply that carries the repo URL, even if they never say "growth", and… [source](https://github.com/arm-pz/x-growth-post) |
 | [agent-rule-eval](https://skills.caffeinity.com/agent-rule-eval/) | Use when someone wants to know whether one rule in AGENTS.md, CLAUDE.md, a skill or a prompt actually changes what their coding agent does, or whether it still works after a model, harness or instruction change: "test my TDD rule", "does… [source](https://github.com/arm-pz/agent-rule-eval) |
+| [post-hooks](https://skills.caffeinity.com/post-hooks/) | Use when someone wants the opening line of a post, thread, LinkedIn post or newsletter intro written or improved: "write a hook for my post", "give me 10 hooks for this thread", "my posts get no impressions, fix the first line", "make this… [source](https://github.com/arm-pz/post-hooks) |
 
 ### Outbound
 
