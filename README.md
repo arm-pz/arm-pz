@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_91 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_99 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -76,6 +76,7 @@ _91 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [ai-consulting-proposal](https://skills.caffeinity.com/ai-consulting-proposal/) | Use when an AI or automation consultant wants to turn discovery notes or client interviews into an ROI-led proposal and close: pains sorted into make money, improve quality or save time with a dollar value backed by a client quote, a… [source](https://github.com/arm-pz/ai-consulting-proposal) |
 | [economize-swarm](https://skills.caffeinity.com/economize-swarm/) | Cuts token and quota burn in EGM (multi-lens Goldfish) reviews and multi-agent Swarm runs before and during execution. [source](https://github.com/arm-pz/economize-swarm) |
 | [agent-use-case-triage](https://skills.caffeinity.com/agent-use-case-triage/) | Use when someone has a proposed or backlogged AI agent use case (or a list of them) and needs to decide whether it should be an agent at all and whether it is ready to build: "should this be an agent?", "which of these agent ideas do we… [source](https://github.com/arm-pz/agent-use-case-triage) |
+| [three-year-financial-model](https://skills.caffeinity.com/three-year-financial-model/) | Builds a 3-year monthly revenue and cost model in Excel from the user''s assumptions, with every assumption on one Inputs sheet, every other cell a live formula, and a Summary with yearly profit, the break-even month and a chart. [source](https://github.com/arm-pz/three-year-financial-model) |
 
 ### Publish & Discover
 
@@ -123,6 +124,7 @@ _91 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [anthropic-claude-code-playbook](https://skills.caffeinity.com/anthropic-claude-code-playbook/) | Apply Anthropic's 5 internal Claude Code workflows and team operating patterns to any codebase or task. [source](https://github.com/arm-pz/anthropic-claude-code-playbook) |
 | [aeo-loss-diagnosis](https://skills.caffeinity.com/aeo-loss-diagnosis/) | Turn the buying questions where AI assistants (ChatGPT, Claude, Gemini, Perplexity) recommend your competitors instead of you into a ranked, evidence-backed fix list. [source](https://github.com/arm-pz/aeo-loss-diagnosis) |
 | [trim-agent-harness](https://skills.caffeinity.com/trim-agent-harness/) | Audit an AI agent harness (system prompt, tool list, command timeouts, context compaction) and produce a trim plan that hands decisions back to a capable model, following the Freehand paper (arXiv 2612.02442) - one shell with model-set… [source](https://github.com/arm-pz/trim-agent-harness) |
+| [local-business-site](https://skills.caffeinity.com/local-business-site/) | Builds a finished one-page website for a small local business (shop, salon, trade, clinic, cafe) from the owner''s own details: services, prices, hours and contact info, as one HTML file that works on phones. [source](https://github.com/arm-pz/local-business-site) |
 
 ### SEO & Search
 
@@ -148,6 +150,12 @@ _91 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [x-growth-post](https://skills.caffeinity.com/x-growth-post/) | Use when someone asks to draft an X (Twitter) post or tweet to get GitHub stars or forks for an open-source tool: one package with a link-free main post plus a first reply that carries the repo URL, even if they never say "growth", and… [source](https://github.com/arm-pz/x-growth-post) |
 | [agent-rule-eval](https://skills.caffeinity.com/agent-rule-eval/) | Use when someone wants to know whether one rule in AGENTS.md, CLAUDE.md, a skill or a prompt actually changes what their coding agent does, or whether it still works after a model, harness or instruction change: "test my TDD rule", "does… [source](https://github.com/arm-pz/agent-rule-eval) |
 | [post-hooks](https://skills.caffeinity.com/post-hooks/) | Use when someone wants the opening line of a post, thread, LinkedIn post or newsletter intro written or improved: "write a hook for my post", "give me 10 hooks for this thread", "my posts get no impressions, fix the first line", "make this… [source](https://github.com/arm-pz/post-hooks) |
+| [blog-to-pdf-guide](https://skills.caffeinity.com/blog-to-pdf-guide/) | Turns blog posts the user already wrote into a give-away PDF guide for growing an email list: 5 to 7 chapters in a logical order, repeats cut, a checklist after each chapter, title and contents pages and a final call to action, in the… [source](https://github.com/arm-pz/blog-to-pdf-guide) |
+| [cut-trial-variants](https://skills.caffeinity.com/cut-trial-variants/) | Turn one source video or list video into 3-5 genuinely distinct Instagram trial reel variants with an overlap budget, unique captions, a spaced posting schedule, and a 48-hour scorecard. [source](https://github.com/arm-pz/cut-trial-variants) |
+| [explainer-video-script](https://skills.caffeinity.com/explainer-video-script/) | Writes a 60-second explainer video script (about 150 spoken words) and a shot list table in one Word file, so a video editor can start without a call: problem in the first 5 seconds, the product''s fix in 3 steps, one call to action… [source](https://github.com/arm-pz/explainer-video-script) |
+| [localize-document](https://skills.caffeinity.com/localize-document/) | Translates a Word or PowerPoint file into another language for readers in a specific country, editing a copy so layout and formatting stay the same: local date, number and phone formats, idioms swapped for local equivalents, amounts and… [source](https://github.com/arm-pz/localize-document) |
+| [pitch-deck-from-notes](https://skills.caffeinity.com/pitch-deck-from-notes/) | Turns a founder''s scattered notes into a 10-slide PowerPoint pitch deck (problem, solution, product, market, model, traction, competition, team, ask, contact) with one full-sentence headline per slide and only the numbers in the notes. [source](https://github.com/arm-pz/pitch-deck-from-notes) |
+| [survey-findings-report](https://skills.caffeinity.com/survey-findings-report/) | Turns a raw survey export (CSV) into the Word findings report a research freelancer would hand back: answer counts for every question, open-text answers grouped into themes, charts, real quotes and three recommendations, with every number… [source](https://github.com/arm-pz/survey-findings-report) |
 
 ### Outbound
 
