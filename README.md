@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_99 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_100 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -77,6 +77,7 @@ _99 skills and 7 mods in 9 groups. This block is generated from the [skills site
 | [economize-swarm](https://skills.caffeinity.com/economize-swarm/) | Cuts token and quota burn in EGM (multi-lens Goldfish) reviews and multi-agent Swarm runs before and during execution. [source](https://github.com/arm-pz/economize-swarm) |
 | [agent-use-case-triage](https://skills.caffeinity.com/agent-use-case-triage/) | Use when someone has a proposed or backlogged AI agent use case (or a list of them) and needs to decide whether it should be an agent at all and whether it is ready to build: "should this be an agent?", "which of these agent ideas do we… [source](https://github.com/arm-pz/agent-use-case-triage) |
 | [three-year-financial-model](https://skills.caffeinity.com/three-year-financial-model/) | Builds a 3-year monthly revenue and cost model in Excel from the user''s assumptions, with every assumption on one Inputs sheet, every other cell a live formula, and a Summary with yearly profit, the break-even month and a chart. [source](https://github.com/arm-pz/three-year-financial-model) |
+| [exercise-to-animation](https://skills.caffeinity.com/exercise-to-animation/) | Create or reuse a 12-pose exercise sheet and export a looping GIF and a nine-second vertical MP4. [source](https://github.com/arm-pz/exercise-to-animation) |
 
 ### Publish & Discover
 
