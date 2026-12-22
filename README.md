@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_100 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_101 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -194,6 +194,7 @@ _100 skills and 7 mods in 9 groups. This block is generated from the [skills sit
 | [topic-primer](https://skills.caffeinity.com/topic-primer/) | A world-class teacher for any topic, from zero background toward expert depth. [source](https://github.com/arm-pz/topic-primer) |
 | [study-system](https://skills.caffeinity.com/study-system/) | Builds the system around a skill you are acquiring: the minimum components, a beginner-to-practitioner roadmap, deliberate practice, spaced repetition and an honest mastery check. [source](https://github.com/arm-pz/study-system) |
 | [course-builder](https://skills.caffeinity.com/course-builder/) | A course for a class or cohort: measurable outcomes, modules in prerequisite order, an assessment for every outcome and a time budget that fits, checked by a script before the first session. [source](https://github.com/arm-pz/caffeinity-skills) |
+| [deeper-not-bigger](https://skills.caffeinity.com/deeper-not-bigger/) | Rewrites a task at three levels, does the deeper version without adding deliverables, and tests it against an outside check locked before the work starts. [source](https://github.com/arm-pz/deeper-not-bigger) |
 
 ### Brews
 
