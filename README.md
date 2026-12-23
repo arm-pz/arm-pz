@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_101 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_102 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -157,6 +157,7 @@ _101 skills and 7 mods in 9 groups. This block is generated from the [skills sit
 | [localize-document](https://skills.caffeinity.com/localize-document/) | Translates a Word or PowerPoint file into another language for readers in a specific country, editing a copy so layout and formatting stay the same: local date, number and phone formats, idioms swapped for local equivalents, amounts and… [source](https://github.com/arm-pz/localize-document) |
 | [pitch-deck-from-notes](https://skills.caffeinity.com/pitch-deck-from-notes/) | Turns a founder''s scattered notes into a 10-slide PowerPoint pitch deck (problem, solution, product, market, model, traction, competition, team, ask, contact) with one full-sentence headline per slide and only the numbers in the notes. [source](https://github.com/arm-pz/pitch-deck-from-notes) |
 | [survey-findings-report](https://skills.caffeinity.com/survey-findings-report/) | Turns a raw survey export (CSV) into the Word findings report a research freelancer would hand back: answer counts for every question, open-text answers grouped into themes, charts, real quotes and three recommendations, with every number… [source](https://github.com/arm-pz/survey-findings-report) |
+| [build-scroll-page](https://skills.caffeinity.com/build-scroll-page/) | Builds a scroll-driven landing page, hero, portfolio or storefront with one scroll moment (camera move, layers parting, route drawing itself, frame-sequence film, sideways reel), starting from an original pattern, rebranding it, and… [source](https://github.com/arm-pz/build-scroll-page) |
 
 ### Outbound
 
