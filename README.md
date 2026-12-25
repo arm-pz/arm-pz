@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_102 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_106 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -78,6 +78,8 @@ _102 skills and 7 mods in 9 groups. This block is generated from the [skills sit
 | [agent-use-case-triage](https://skills.caffeinity.com/agent-use-case-triage/) | Use when someone has a proposed or backlogged AI agent use case (or a list of them) and needs to decide whether it should be an agent at all and whether it is ready to build: "should this be an agent?", "which of these agent ideas do we… [source](https://github.com/arm-pz/agent-use-case-triage) |
 | [three-year-financial-model](https://skills.caffeinity.com/three-year-financial-model/) | Builds a 3-year monthly revenue and cost model in Excel from the user''s assumptions, with every assumption on one Inputs sheet, every other cell a live formula, and a Summary with yearly profit, the break-even month and a chart. [source](https://github.com/arm-pz/three-year-financial-model) |
 | [exercise-to-animation](https://skills.caffeinity.com/exercise-to-animation/) | Create or reuse a 12-pose exercise sheet and export a looping GIF and a nine-second vertical MP4. [source](https://github.com/arm-pz/exercise-to-animation) |
+| [gemini-docs-mcp-setup](https://skills.caffeinity.com/gemini-docs-mcp-setup/) | Use when someone wants a coding agent to stop writing outdated Gemini API code, or asks to set up, connect, install, verify or fix the Gemini Docs MCP server (geminiDocs, gemini-api-docs-mcp.dev) or the official Gemini Agent Skills… [source](https://github.com/arm-pz/gemini-docs-mcp-setup) |
+| [skills-in-chrome](https://skills.caffeinity.com/skills-in-chrome/) | Use when someone wants to turn an AI prompt they keep retyping on web pages into a reusable Skill in Chrome (Gemini in Chrome): "save this prompt as a Chrome skill", "I keep pasting the same prompt on every page", "make a Gemini in Chrome… [source](https://github.com/arm-pz/skills-in-chrome) |
 
 ### Publish & Discover
 
@@ -126,6 +128,7 @@ _102 skills and 7 mods in 9 groups. This block is generated from the [skills sit
 | [aeo-loss-diagnosis](https://skills.caffeinity.com/aeo-loss-diagnosis/) | Turn the buying questions where AI assistants (ChatGPT, Claude, Gemini, Perplexity) recommend your competitors instead of you into a ranked, evidence-backed fix list. [source](https://github.com/arm-pz/aeo-loss-diagnosis) |
 | [trim-agent-harness](https://skills.caffeinity.com/trim-agent-harness/) | Audit an AI agent harness (system prompt, tool list, command timeouts, context compaction) and produce a trim plan that hands decisions back to a capable model, following the Freehand paper (arXiv 2612.02442) - one shell with model-set… [source](https://github.com/arm-pz/trim-agent-harness) |
 | [local-business-site](https://skills.caffeinity.com/local-business-site/) | Builds a finished one-page website for a small local business (shop, salon, trade, clinic, cafe) from the owner''s own details: services, prices, hours and contact info, as one HTML file that works on phones. [source](https://github.com/arm-pz/local-business-site) |
+| [google-security-checkup](https://skills.caffeinity.com/google-security-checkup/) | Use when someone wants to audit their own Google Account: run a Google Security Checkup, see which devices are signed in, review or remove unused third-party and linked app access, set up or switch to passkeys, confirm recovery email… [source](https://github.com/arm-pz/google-security-checkup) |
 
 ### SEO & Search
 
@@ -158,6 +161,7 @@ _102 skills and 7 mods in 9 groups. This block is generated from the [skills sit
 | [pitch-deck-from-notes](https://skills.caffeinity.com/pitch-deck-from-notes/) | Turns a founder''s scattered notes into a 10-slide PowerPoint pitch deck (problem, solution, product, market, model, traction, competition, team, ask, contact) with one full-sentence headline per slide and only the numbers in the notes. [source](https://github.com/arm-pz/pitch-deck-from-notes) |
 | [survey-findings-report](https://skills.caffeinity.com/survey-findings-report/) | Turns a raw survey export (CSV) into the Word findings report a research freelancer would hand back: answer counts for every question, open-text answers grouped into themes, charts, real quotes and three recommendations, with every number… [source](https://github.com/arm-pz/survey-findings-report) |
 | [build-scroll-page](https://skills.caffeinity.com/build-scroll-page/) | Builds a scroll-driven landing page, hero, portfolio or storefront with one scroll moment (camera move, layers parting, route drawing itself, frame-sequence film, sideways reel), starting from an original pattern, rebranding it, and… [source](https://github.com/arm-pz/build-scroll-page) |
+| [gemini-file-slicing](https://skills.caffeinity.com/gemini-file-slicing/) | Use when someone sends large PDFs, Word, PowerPoint or OpenDocument files, spreadsheets, audio or video to the Gemini API and wants only part read, or wants lower Gemini file token costs: "only send pages 3 to 7 of this PDF to Gemini"… [source](https://github.com/arm-pz/gemini-file-slicing) |
 
 ### Outbound
 
