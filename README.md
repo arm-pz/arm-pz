@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_107 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_108 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -81,6 +81,7 @@ _107 skills and 7 mods in 9 groups. This block is generated from the [skills sit
 | [gemini-docs-mcp-setup](https://skills.caffeinity.com/gemini-docs-mcp-setup/) | Use when someone wants a coding agent to stop writing outdated Gemini API code, or asks to set up, connect, install, verify or fix the Gemini Docs MCP server (geminiDocs, gemini-api-docs-mcp.dev) or the official Gemini Agent Skills… [source](https://github.com/arm-pz/gemini-docs-mcp-setup) |
 | [skills-in-chrome](https://skills.caffeinity.com/skills-in-chrome/) | Use when someone wants to turn an AI prompt they keep retyping on web pages into a reusable Skill in Chrome (Gemini in Chrome): "save this prompt as a Chrome skill", "I keep pasting the same prompt on every page", "make a Gemini in Chrome… [source](https://github.com/arm-pz/skills-in-chrome) |
 | [ai-board-of-directors](https://skills.caffeinity.com/ai-board-of-directors/) | Use when someone wants an AI Board of Directors, a group chat of experts, or named mental-model advisors (Munger, Hormozi, MrBeast, Musk, Jobs) to tear apart a product, content, growth, offer, pricing, positioning or business decision… [source](https://github.com/arm-pz/ai-board-of-directors) |
+| [customer-sentence-miner](https://skills.caffeinity.com/customer-sentence-miner/) | Use when someone wants to mine customer sentences, voice-of-customer quotes or buyer language from sales call transcripts, support tickets, lost-deal notes, competitor reviews, surveys, or Reddit, X and forum threads, and turn them into… [source](https://github.com/arm-pz/customer-sentence-miner) |
 
 ### Publish & Discover
 
