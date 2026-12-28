@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_108 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_109 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -82,6 +82,7 @@ _108 skills and 7 mods in 9 groups. This block is generated from the [skills sit
 | [skills-in-chrome](https://skills.caffeinity.com/skills-in-chrome/) | Use when someone wants to turn an AI prompt they keep retyping on web pages into a reusable Skill in Chrome (Gemini in Chrome): "save this prompt as a Chrome skill", "I keep pasting the same prompt on every page", "make a Gemini in Chrome… [source](https://github.com/arm-pz/skills-in-chrome) |
 | [ai-board-of-directors](https://skills.caffeinity.com/ai-board-of-directors/) | Use when someone wants an AI Board of Directors, a group chat of experts, or named mental-model advisors (Munger, Hormozi, MrBeast, Musk, Jobs) to tear apart a product, content, growth, offer, pricing, positioning or business decision… [source](https://github.com/arm-pz/ai-board-of-directors) |
 | [customer-sentence-miner](https://skills.caffeinity.com/customer-sentence-miner/) | Use when someone wants to mine customer sentences, voice-of-customer quotes or buyer language from sales call transcripts, support tickets, lost-deal notes, competitor reviews, surveys, or Reddit, X and forum threads, and turn them into… [source](https://github.com/arm-pz/customer-sentence-miner) |
+| [ai-visibility-tracker](https://skills.caffeinity.com/ai-visibility-tracker/) | Use when someone wants to track whether AI assistants (ChatGPT, Claude, Gemini, Perplexity) name their brand when buyers ask 25-50 real buyer questions, who gets named instead, and which sites the answers cite, then turn those cited… [source](https://github.com/arm-pz/ai-visibility-tracker) |
 
 ### Publish & Discover
 
