@@ -41,7 +41,7 @@ Plain-markdown skills that teach Claude Code, Codex and Cursor one job each. The
 <summary><b>Browse the full catalog</b> (generated from the skills site)</summary>
 
 <!-- skills:start -->
-_109 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
+_123 skills and 7 mods in 9 groups. This block is generated from the [skills site](https://skills.caffeinity.com) manifest; edit the manifest, not this README._
 
 ### Start Here
 
@@ -83,6 +83,14 @@ _109 skills and 7 mods in 9 groups. This block is generated from the [skills sit
 | [ai-board-of-directors](https://skills.caffeinity.com/ai-board-of-directors/) | Use when someone wants an AI Board of Directors, a group chat of experts, or named mental-model advisors (Munger, Hormozi, MrBeast, Musk, Jobs) to tear apart a product, content, growth, offer, pricing, positioning or business decision… [source](https://github.com/arm-pz/ai-board-of-directors) |
 | [customer-sentence-miner](https://skills.caffeinity.com/customer-sentence-miner/) | Use when someone wants to mine customer sentences, voice-of-customer quotes or buyer language from sales call transcripts, support tickets, lost-deal notes, competitor reviews, surveys, or Reddit, X and forum threads, and turn them into… [source](https://github.com/arm-pz/customer-sentence-miner) |
 | [ai-visibility-tracker](https://skills.caffeinity.com/ai-visibility-tracker/) | Use when someone wants to track whether AI assistants (ChatGPT, Claude, Gemini, Perplexity) name their brand when buyers ask 25-50 real buyer questions, who gets named instead, and which sites the answers cite, then turn those cited… [source](https://github.com/arm-pz/ai-visibility-tracker) |
+| [capture-taste](https://skills.caffeinity.com/capture-taste/) | Captures design and writing taste from accepted versus rejected examples, records a one-sentence reason and explicit scope (project, domain or global) in taste.md, surfaces unwritten patterns, applies matching preferences to a fresh brief… [source](https://github.com/skill-smith/capture-taste) |
+| [character-locomotion-setup](https://skills.caffeinity.com/character-locomotion-setup/) | Sets up believable walk, jog, sprint, sneak and turn cycles for a rigged 3D character, and checks an exported clip for the faults that make motion look like a puppet. [source](https://github.com/skill-smith/character-locomotion-setup) |
+| [fix-skill-checks](https://skills.caffeinity.com/fix-skill-checks/) | Triages static SkillEvaluator Tier 1 JSON findings for an agent skill, audits the cited file and rule, plans minimal authorized repairs, and reruns comparable scans with a before and after scorecard. [source](https://github.com/skill-smith/fix-skill-checks) |
+| [made-up-line-spotter](https://skills.caffeinity.com/made-up-line-spotter/) | Checks an AI answer against the notes or sources the user pasted, one line at a time. [source](https://github.com/skill-smith/made-up-line-spotter) |
+| [rag-plain-english](https://skills.caffeinity.com/rag-plain-english/) | Teaches retrieval [RAG] to non-engineers, one question at a time, with the closed-book quiz (the chat app answers from memory) vs the open-book binder (it looks up your pages first, then answers and points to the page). [source](https://github.com/skill-smith/rag-plain-english) |
+| [stop-repeat-feedback](https://skills.caffeinity.com/stop-repeat-feedback/) | Turns feedback someone has had to give twice into lessons that the next task must pass, so the same correction is not needed a third time. [source](https://github.com/skill-smith/stop-repeat-feedback) |
+| [voice-to-brief](https://skills.caffeinity.com/voice-to-brief/) | Turns a rough spoken or typed request, including mid-sentence corrections and any screenshot, selection or app context, into one paste-ready prompt for another app or agent. [source](https://github.com/skill-smith/voice-to-brief) |
+| [weekly-update-coach](https://skills.caffeinity.com/weekly-update-coach/) | Coaches a beginner, one question at a time, through turning their own messy weekly work notes into a short update they can send. [source](https://github.com/skill-smith/weekly-update-coach) |
 
 ### Publish & Discover
 
@@ -132,6 +140,7 @@ _109 skills and 7 mods in 9 groups. This block is generated from the [skills sit
 | [trim-agent-harness](https://skills.caffeinity.com/trim-agent-harness/) | Audit an AI agent harness (system prompt, tool list, command timeouts, context compaction) and produce a trim plan that hands decisions back to a capable model, following the Freehand paper (arXiv 2612.02442) - one shell with model-set… [source](https://github.com/arm-pz/trim-agent-harness) |
 | [local-business-site](https://skills.caffeinity.com/local-business-site/) | Builds a finished one-page website for a small local business (shop, salon, trade, clinic, cafe) from the owner''s own details: services, prices, hours and contact info, as one HTML file that works on phones. [source](https://github.com/arm-pz/local-business-site) |
 | [google-security-checkup](https://skills.caffeinity.com/google-security-checkup/) | Use when someone wants to audit their own Google Account: run a Google Security Checkup, see which devices are signed in, review or remove unused third-party and linked app access, set up or switch to passkeys, confirm recovery email… [source](https://github.com/arm-pz/google-security-checkup) |
+| [invariant-graph](https://skills.caffeinity.com/invariant-graph/) | Audit architecture invariants across the full default-branch tree after merge and trace regressions to commits using persisted scorecards. [source](https://github.com/skill-smith/invariant-graph) |
 
 ### SEO & Search
 
@@ -150,7 +159,7 @@ _109 skills and 7 mods in 9 groups. This block is generated from the [skills sit
 
 | Skill | What it does |
 |---|---|
-| [wordsmith](https://skills.caffeinity.com/wordsmith/) | Teaches your agent to edit, not just generate: 44 commands across 5 disciplines that tighten, rewrite, critique and proofread while keeping the author's meaning, hedges and voice intact. [source](https://github.com/arm-pz/wordsmith) |
+| [wordsmith](https://skills.caffeinity.com/wordsmith/) | Teaches your agent to edit, not just generate: 44 commands across 5 disciplines that tighten, rewrite, critique and proofread while keeping the author's meaning, hedges and voice intact. [source](https://github.com/skill-smith/wordsmith) |
 | [platform-content](https://skills.caffeinity.com/platform-content/) | Writes platform-native content packs from one brief: X threads, LinkedIn posts, YouTube and TikTok scripts, Instagram captions, newsletters and blog articles, each shaped to how that platform is actually read. [source](https://github.com/arm-pz/platform-content) |
 | [sales-copy](https://skills.caffeinity.com/sales-copy/) | Writes buyer-facing conversion assets: long-form sales pages, landing pages, launch and abandoned-cart email sequences and ad variations, built on the offer and the objections you can actually back. [source](https://github.com/arm-pz/sales-copy) |
 | [ai-team-blueprint](https://skills.caffeinity.com/ai-team-blueprint/) | Guide a solo operator or small business from "I want an AI team" to a ready-to-run v1 blueprint for a team of 3 to 5 Claude agents. [source](https://github.com/arm-pz/ai-team-blueprint) |
@@ -165,6 +174,7 @@ _109 skills and 7 mods in 9 groups. This block is generated from the [skills sit
 | [survey-findings-report](https://skills.caffeinity.com/survey-findings-report/) | Turns a raw survey export (CSV) into the Word findings report a research freelancer would hand back: answer counts for every question, open-text answers grouped into themes, charts, real quotes and three recommendations, with every number… [source](https://github.com/arm-pz/survey-findings-report) |
 | [build-scroll-page](https://skills.caffeinity.com/build-scroll-page/) | Builds a scroll-driven landing page, hero, portfolio or storefront with one scroll moment (camera move, layers parting, route drawing itself, frame-sequence film, sideways reel), starting from an original pattern, rebranding it, and… [source](https://github.com/arm-pz/build-scroll-page) |
 | [gemini-file-slicing](https://skills.caffeinity.com/gemini-file-slicing/) | Use when someone sends large PDFs, Word, PowerPoint or OpenDocument files, spreadsheets, audio or video to the Gemini API and wants only part read, or wants lower Gemini file token costs: "only send pages 3 to 7 of this PDF to Gemini"… [source](https://github.com/arm-pz/gemini-file-slicing) |
+| [paste-safety-check](https://skills.caffeinity.com/paste-safety-check/) | Checks text a beginner is about to paste into ChatGPT, Claude or Gemini and flags personal details (emails, phone numbers, addresses, ID, bank and card numbers, dates of birth), passwords, API keys, login links with tokens, customer or… [source](https://github.com/skill-smith/paste-safety-check) |
 
 ### Outbound
 
@@ -188,6 +198,10 @@ _109 skills and 7 mods in 9 groups. This block is generated from the [skills sit
 | [skills-to-dynamic-workflow](https://skills.caffeinity.com/skills-to-dynamic-workflow/) | Turns a workflow, an ordered set of agent skills, or an existing orchestrator (a chain skill, a workflow agent, a folder of subagent prompts) into a Claude Code dynamic workflow script that runs those skills as subagents. [source](https://github.com/arm-pz/skills-to-dynamic-workflow) |
 | [remote-job-boards](https://skills.caffeinity.com/remote-job-boards/) | Use when someone hunting for remote work asks where to look: which remote job boards fit their role, region and pay model (full-time, contract, freelance, crypto or web3), a short ranked list instead of 40 open tabs, a weekly scan routine… [source](https://github.com/arm-pz/remote-job-boards) |
 | [agent-step-graph](https://skills.caffeinity.com/agent-step-graph/) | Use when a repeatable agent job burns tokens because the model is asked what to do after every step (write the file, compile, run tests, lint, build, migrate, release) even though the next step is already known: "my agent keeps calling the… [source](https://github.com/arm-pz/agent-step-graph) |
+| [five-line-prompt](https://skills.caffeinity.com/five-line-prompt/) | Turns a beginner's rough typed request like \"write something about our sale\" into one ready-to-paste prompt using the five lines from learn.caffeinity.com Lesson 2: Job (what to make), Material (what to work from), Reader (who it is… [source](https://github.com/skill-smith/five-line-prompt) |
+| [job-feed](https://skills.caffeinity.com/job-feed/) | Pulls live job postings from the Firecrawl job feed, keeps the ones that fit the user's lanes and location rules and that an agent can actually read, and hands the shortlist to the land-a-job workflow (recruiter-lens, then applicant-kit). [source](https://github.com/skill-smith/job-feed) |
+| [project-memory](https://skills.caffeinity.com/project-memory/) | Turn messy project handoffs into a short project index and dated, source-linked decisions, verified status, blockers and next steps that a fresh agent can safely resume. [source](https://github.com/skill-smith/project-memory) |
+| [safe-retry](https://skills.caffeinity.com/safe-retry/) | Tests whether a scheduled or recurring job (weekly emails, reminders, invoices, webhooks, agent sends) can run again without doing the same thing twice. [source](https://github.com/skill-smith/safe-retry) |
 
 ### Thinking & Learning
 
